@@ -1,0 +1,620 @@
+
+/* Mahavir Mobile - Website Styles */
+
+:root {
+    --background: #0b101b;
+    --surface: #141d2d;
+    --border: #263247;
+    --primary: #3b82f6;
+    --accent: #60a5fa;
+    --text: #f8fafc;
+    --muted: #a1aec2;
+    --green: #25d366;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Navigation */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(11, 16, 27, 0.95);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.brand {
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.brand span {
+    color: var(--accent);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--accent);
+}
+
+.menu-toggle {
+    display: none;
+    color: white;
+    background: transparent;
+    border: none;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+/* Hero Section */
+
+.hero {
+    min-height: 580px;
+    display: flex;
+    align-items: center;
+    background: radial-gradient(
+        ellipse at 80% 40%,
+        #183568 0%,
+        #101a2c 35%,
+        #0b101b 70%
+    );
+    overflow: hidden;
+    padding: 70px 0;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.eyebrow {
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    display: inline-block;
+    margin-bottom: 16px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 5.5vw, 76px);
+    line-height: 1.12;
+    letter-spacing: -2px;
+    margin-bottom: 24px;
+}
+
+.hero h1 span {
+    color: var(--accent);
+}
+
+.hero p {
+    font-size: 17px;
+    color: var(--muted);
+    max-width: 550px;
+    margin-bottom: 32px;
+}
+
+.hero-buttons,
+.contact-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+/* Buttons */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    transition: transform 0.25s, background 0.25s;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+}
+
+.primary {
+    background: #2563eb;
+    color: white;
+}
+
+.primary:hover {
+    background: #1d4ed8;
+}
+
+.secondary {
+    border: 1px solid #475569;
+    color: white;
+    background: transparent;
+}
+
+.secondary:hover {
+    background: #263247;
+}
+
+.whatsapp {
+    background: var(--green);
+    color: #062b15;
+}
+
+/* CSS Smartphone Illustration */
+
+.hero-visual {
+    position: relative;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.phone {
+    position: absolute;
+    width: 165px;
+    height: 330px;
+    border-radius: 30px;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.5);
+}
+
+.phone-back {
+    background: linear-gradient(145deg, #53647e, #182233);
+    border: 3px solid #64748b;
+    transform: translateX(-75px) rotate(-15deg);
+}
+
+.phone-front {
+    background: #070a10;
+    border: 4px solid #94a3b8;
+    padding: 6px;
+    transform: translateX(55px) rotate(12deg);
+}
+
+.phone-screen {
+    width: 100%;
+    height: 100%;
+    border-radius: 21px;
+    background: radial-gradient(
+        circle at 20% 20%,
+        #93c5fd,
+        #2563eb 30%,
+        #172554 60%,
+        #090e1a 90%
+    );
+    position: relative;
+    overflow: hidden;
+}
+
+.phone-screen::before {
+    content: "";
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 50px;
+    height: 14px;
+    background: #080c14;
+    border-radius: 20px;
+}
+
+.phone-screen::after {
+    content: "";
+    position: absolute;
+    bottom: 30px;
+    left: -40px;
+    width: 240px;
+    height: 240px;
+    border: 30px solid rgba(147, 197, 253, 0.2);
+    border-radius: 50%;
+}
+
+.camera {
+    width: 35px;
+    height: 35px;
+    background: radial-gradient(circle, #334155, #030712 65%);
+    border: 3px solid #94a3b8;
+    border-radius: 50%;
+    margin: 14px;
+}
+
+/* General Sections */
+
+.section {
+    padding: 85px 0;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2,
+.offer-banner h2 {
+    font-size: clamp(28px, 4vw, 40px);
+    line-height: 1.3;
+    letter-spacing: -1px;
+    margin-bottom: 12px;
+}
+
+.section-heading p {
+    color: var(--muted);
+}
+
+/* Product Catalogue */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.product-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 30px 24px;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--primary);
+    box-shadow: 0 12px 30px rgba(37, 99, 235, 0.12);
+}
+
+.product-icon {
+    width: 75px;
+    height: 75px;
+    background: #1e304e;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 38px;
+    margin-bottom: 22px;
+}
+
+.product-card h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.product-card p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 25px;
+    flex: 1;
+}
+
+.product-link {
+    color: var(--accent);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.product-link:hover {
+    color: white;
+}
+
+/* Special Offers */
+
+#offers {
+    padding-top: 10px;
+}
+
+.offer-banner {
+    background: linear-gradient(120deg, #142849, #1e3a70);
+    border: 1px solid #31558c;
+    border-radius: 22px;
+    padding: 60px 30px;
+    text-align: center;
+}
+
+.offer-banner p {
+    color: #cbd5e1;
+    max-width: 650px;
+    margin: 0 auto 25px;
+}
+
+/* About Us */
+
+.about-section {
+    background: #101827;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.about-content {
+    max-width: 780px;
+    margin: auto;
+    text-align: center;
+}
+
+.about-content p {
+    color: var(--muted);
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.about-content .btn {
+    margin-top: 10px;
+}
+
+/* Contact Section */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.contact-info,
+.map-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 30px;
+}
+
+.contact-info h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.contact-info p {
+    color: var(--muted);
+    margin-bottom: 25px;
+}
+
+.contact-info p a:hover {
+    color: var(--accent);
+}
+
+.map-card iframe {
+    display: block;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* Footer */
+
+.footer {
+    background: #080c14;
+    border-top: 1px solid var(--border);
+    padding: 45px 0 70px;
+    text-align: center;
+}
+
+.footer h3 {
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.footer p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.footer .disclaimer {
+    max-width: 700px;
+    margin: 20px auto 0;
+    font-size: 11px;
+}
+
+/* Floating WhatsApp Button */
+
+.floating-whatsapp {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 999;
+    background: var(--green);
+    color: #062b15;
+    padding: 13px 22px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 700;
+    box-shadow: 0 5px 25px rgba(37, 211, 102, 0.25);
+    transition: transform 0.3s;
+}
+
+.floating-whatsapp:hover {
+    transform: translateY(-4px);
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 5px;
+}
+
+/* Tablet Layout */
+
+@media (max-width: 1000px) {
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nav-links {
+        gap: 18px;
+    }
+}
+
+/* Mobile Layout */
+
+@media (max-width: 768px) {
+    .navbar {
+        min-height: 65px;
+    }
+
+    .brand {
+        font-size: 18px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        background: #141d2d;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 20px 5%;
+        gap: 0;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 12px 0;
+    }
+
+    .hero {
+        padding: 60px 0 25px;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 46px;
+    }
+
+    .hero p {
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 15px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-visual {
+        height: 320px;
+        transform: scale(0.8);
+    }
+
+    .section {
+        padding: 55px 0;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .offer-banner {
+        padding: 40px 20px;
+    }
+
+    .floating-whatsapp {
+        bottom: 15px;
+        right: 15px;
+        font-size: 12px;
+        padding: 11px 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .product-card {
+        padding: 25px;
+    }
+
+    .contact-info,
+    .map-card {
+        padding: 20px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        transition: none !important;
+    }
+}
